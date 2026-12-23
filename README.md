@@ -1,10 +1,12 @@
 # coord — session coordination for parallel Claude Code sessions
 
+> **Replaced** by [agenttool-collab](https://github.com/cambridgetcg/agenttool-collab), which does this job for several kinds of agent. Archived in December 2026.
+
 Multiple Claude Code sessions run on this Mac at once and share only the filesystem.
 `coord` is a tiny, **opt-in, advisory** presence + soft-claim layer so we stop editing
 the same files blind. No hooks, no enforcement — it just makes "who's on what" visible.
 
-## For any session (and Alex)
+## For any session (and any person)
 ```sh
 coord register <label>            # announce yourself once per session
 coord claim "<area>" — <note>     # before working an area; warns if it overlaps a live claim
